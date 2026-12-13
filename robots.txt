@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://irfanbs9.github.io/pakcartools/sitemap.xml
